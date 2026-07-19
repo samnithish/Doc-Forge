@@ -1,0 +1,11 @@
+StudentID,Name,Department,Year,CGPA,Email,Phone,DOB,Address,BloodGroup
+STU001,Aravind Kumar,Computer Science,3rd Year,8.72,aravind.kumar@college.edu,9876543210,2003-05-14,12 Anna Nagar Chennai,O+
+STU002,Priya Sharma,Electronics,2nd Year,9.15,priya.sharma@college.edu,9845612378,2004-02-20,45 MG Road Bangalore,A+
+STU003,Mohammed Irfan,Mechanical,4th Year,7.89,irfan.m@college.edu,9123456780,2002-11-08,78 Jubilee Hills Hyderabad,B+
+STU004,Sneha Reddy,Information Technology,1st Year,8.45,sneha.reddy@college.edu,9567834120,2005-07-22,23 Banjara Hills Hyderabad,AB+
+STU005,Karthik Raj,Computer Science,3rd Year,7.56,karthik.raj@college.edu,9234567891,2003-09-30,56 T Nagar Chennai,O-
+STU006,Divya Lakshmi,Civil Engineering,2nd Year,8.91,divya.l@college.edu,9345678912,2004-01-15,89 Koramangala Bangalore,A-
+STU007,Rahul Menon,Electrical,4th Year,8.23,rahul.menon@college.edu,9456789023,2002-06-03,34 Marine Drive Kochi,B-
+STU008,Ananya Nair,Computer Science,1st Year,9.34,ananya.nair@college.edu,9567890134,2005-12-11,67 Vellayambalam Trivandrum,O+
+STU009,Vikram Singh,Mechanical,3rd Year,7.12,vikram.s@college.edu,9678901245,2003-03-25,12 Sector 17 Chandigarh,AB-
+STU010,Fatima Begum,Electronics,2nd Year,8.67,fatima.b@college.edu,9789012356,2004-08-19,45 Charminar Road Hyderabad,A+

@@ -1,0 +1,58 @@
+{
+  "name": "docforge",
+  "version": "1.0.0",
+  "description": "Bulk document generator from CSV/Excel datasets with template editor",
+  "main": "public/electron.js",
+  "homepage": "./",
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "electron-dev": "concurrently \"cross-env BROWSER=none npm start\" \"wait-on http://localhost:3000 && electron .\"",
+    "electron-build": "npm run build && electron-builder",
+    "test": "react-scripts test"
+  },
+  "dependencies": {
+    "docx": "^8.5.0",
+    "lucide-react": "^0.294.0",
+    "papaparse": "^5.4.1",
+    "pdfmake": "^0.2.10",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-quill": "^2.0.0",
+    "react-scripts": "5.0.1",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "cross-env": "^7.0.3",
+    "electron": "^28.0.0",
+    "electron-builder": "^24.9.1",
+    "wait-on": "^7.2.0"
+  },
+  "build": {
+    "appId": "com.docforge.app",
+    "productName": "DocForge",
+    "files": [
+      "build/**/*",
+      "public/electron.js",
+      "public/preload.js",
+      "scripts/**/*"
+    ],
+    "win": {
+      "target": "portable",
+      "icon": "public/icon.ico",
+      "signAndEditExecutable": false
+    },
+    "portable": {
+      "artifactName": "DocForge.exe"
+    }
+  },
+  "browserslist": {
+    "production": [
+      "last 1 electron version"
+    ],
+    "development": [
+      "last 1 electron version"
+    ]
+  }
+}
